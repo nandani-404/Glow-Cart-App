@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "205776408591",
+    "project_id": "glowcart-5a3be",
+    "storage_bucket": "glowcart-5a3be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:205776408591:android:3a6ee2f0e265c668f5137a",
+        "android_client_info": {
+          "package_name": "com.example.glow_cart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCE_trpf8bgKmqQ-P-wmZmkhQHlQT6wmm8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
